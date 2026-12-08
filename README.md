@@ -3,5 +3,5 @@
 Source of the CARIO project page.
 
 - Project page: https://www.dstarai.com/cario/
-- Code: https://github.com/D-Star-Robotics/CARIO
+- Code: Coming soon
 - Paper: https://arxiv.org/abs/2612.10357
