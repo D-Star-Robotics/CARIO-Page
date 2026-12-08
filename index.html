@@ -506,7 +506,7 @@ footer .brand { font-size: 1.2rem; }
       <p class="authors"><span>Honglei Jin<sup>1,2</sup></span>, <span>Haoyang Yu<sup>1,2</sup></span>, <span>Wenshuo Chen<sup>2</sup></span>, <span>Haozhe Jia<sup>1,2</sup></span>, <span>Cheng Liu<sup>1,2</sup></span>, <span>Changyuan Wang<sup>1</sup></span>, <span>Zhuyu Qian<sup>1,2</sup></span>, <span>Yuan Zhang<sup>1</sup></span>, <span>Fei Xu<sup>1</sup></span>, <span>Debang Zhang<sup>1,2</sup></span>, <span>Pinhan Fu<sup>1</sup></span>, <span>Yutao Yue<sup>2,†</sup></span>, <span>Xianda Guo<sup>1,†</sup></span></p>
       <p class="affils"><span><sup>1</sup>D-Star Robotics</span><span><sup>2</sup>The Hong Kong University of Science and Technology (Guangzhou)</span><span class="corr"><sup>†</sup>Corresponding authors</span></p>
       <div class="links">
-        <a class="btn" href="#" data-pending="arXiv" title="The arXiv link is added at release">
+        <a class="btn" href="https://arxiv.org/abs/2612.10357" target="_blank" rel="noopener">
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 1.75h5.5L12.25 4.5v9.75H4z"/><path d="M9.25 1.75V4.75h3"/><path d="M6 8.5h4M6 11h3"/></svg>
           arXiv
         </a>
@@ -748,7 +748,7 @@ footer .brand { font-size: 1.2rem; }
     <div class="wrap">
       <p class="eyebrow reveal"><span class="no">08</span>Citation</p>
       <h2 class="reveal">BibTeX</h2>
-      <p class="lead reveal">The arXiv identifier will be added when the preprint is posted.</p>
+      <p class="lead reveal"><a href="https://arxiv.org/abs/2612.10357">arXiv:2612.10357</a> · <a href="https://arxiv.org/pdf/2612.10357">PDF</a></p>
       <div class="bib">
         <button class="copy" type="button" id="copy-bib">Copy</button>
         <pre id="bibtex">@misc{jin2026cario,
@@ -756,7 +756,9 @@ footer .brand { font-size: 1.2rem; }
   author        = {Jin, Honglei and Yu, Haoyang and Chen, Wenshuo and Jia, Haozhe and Liu, Cheng and Wang, Changyuan and Qian, Zhuyu and Zhang, Yuan and Xu, Fei and Zhang, Debang and Fu, Pinhan and Yue, Yutao and Guo, Xianda},
   year          = {2026},
   archivePrefix = {arXiv},
-  primaryClass  = {cs.RO}
+  primaryClass  = {cs.RO},
+  eprint        = {2612.10357},
+  url           = {https://arxiv.org/abs/2612.10357}
 }</pre>
       </div>
     </div>
@@ -1199,10 +1201,6 @@ footer .brand { font-size: 1.2rem; }
   fitTeaser();
   window.addEventListener("resize", fitTeaser);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTeaser);
-
-  Array.prototype.forEach.call(document.querySelectorAll("[data-pending]"), function (a) {
-    a.addEventListener("click", function (ev) { ev.preventDefault(); });
-  });
 
   var menu = document.getElementById("nav-menu"), menuLabel = document.getElementById("nav-menu-label");
   var menuLinks = Array.prototype.slice.call(menu.querySelectorAll(".menu-panel a"));

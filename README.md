@@ -2,6 +2,6 @@
 
 Source of the CARIO project page.
 
-- Project page: https://d-star-robotics.github.io/CARIO-Page
+- Project page: https://www.dstarai.com/cario/
 - Code: https://github.com/D-Star-Robotics/CARIO
-- Paper: arXiv link coming soon
+- Paper: https://arxiv.org/abs/2612.10357
